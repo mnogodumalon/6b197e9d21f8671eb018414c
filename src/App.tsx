@@ -23,6 +23,9 @@ const ToolsPage = lazy(() => import('@/pages/WorkbenchPage').then(m => ({ defaul
 const FilesPage = lazy(() => import('@/pages/WorkbenchPage').then(m => ({ default: m.FilesPage })));
 const PublicPagesPage = lazy(() => import('@/pages/WorkbenchPage').then(m => ({ default: m.PublicPagesPage })));
 // <custom:imports>
+const IntentAntragPruefenUndAnnehmenPage = lazy(() => import('@/pages/intents/AntragPruefenUndAnnehmenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentFamilienmitgliederUebernehmenPage = lazy(() => import('@/pages/intents/FamilienmitgliederUebernehmenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -118,6 +121,8 @@ export default function App() {
                 <Route path="dateien/:appId/:identifier" element={<FilesPage />} />
                 <Route path="oeffentliche-seiten" element={<PublicPagesPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/antrag-pruefen-und-annehmen" element={<Suspense fallback={<DashboardSkeleton />}><IntentAntragPruefenUndAnnehmenPage /></Suspense>} />
+                <Route path="intents/familienmitglieder-uebernehmen" element={<Suspense fallback={<DashboardSkeleton />}><IntentFamilienmitgliederUebernehmenPage /></Suspense>} />
                 {/* </custom:routes> */}
                 {/* An unknown hash (a bookmark from before a rebuild renamed the
                     flows, a mistyped link) must not be a blank page. */}
