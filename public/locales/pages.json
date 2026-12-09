@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Aktive Mitglieder": "Active members",
+      "Aktive Mitglieder je Mitgliedsart": "Active members by membership type",
+      "Alle Anträge sind bearbeitet — {0} aktiv.": "All applications processed — {0} active.",
+      "Alle Familienmitglieder sind als Mitglieder angelegt.": "All family members have been created as members.",
+      "Als Mitglied übernehmen": "Accept as member",
+      "Annehmen": "Accept",
+      "Antrag annehmen": "Accept application",
+      "Antrag erfassen": "Record application",
+      "Beiträge aktiv / Jahr": "Active fees / year",
+      "Eingegangen": "Received",
+      "Familienmitglieder ohne Mitgliedschaft": "Family members without membership",
+      "Im Ablauf bestätigen": "Confirm in the process",
+      "In Prüfung": "Under review",
+      "Keine offenen Anträge — alles bearbeitet.": "No open applications — all processed.",
+      "Mitgliedsart": "Membership type",
+      "Neu eingegangen": "Newly received",
+      "Prüfen": "Review",
+      "Prüfung starten": "Start review",
+      "Status wird im Ablauf gesetzt": "Status is set during the process",
+      "Wartet am längsten": "Waiting longest",
+      "bei {0}": "at {0}",
+      "{0} ist bzw. sind gerade in Prüfung.": "{0} currently under review.",
+      "{0} muss noch als eigenes Mitglied angelegt werden.": "{0} still needs to be created as a separate member.",
+      "{0} warten auf die erste Prüfung.": "{0} are awaiting initial review.",
+      "{0} wartet auf die erste Prüfung.": "{0} is awaiting initial review.",
+      "Übernehmen": "Accept"
+    }
+  },
+  "v": 1
+}

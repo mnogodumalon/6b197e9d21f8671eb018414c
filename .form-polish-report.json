@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "Mitgliedsanträge": {
+      "placeholders_set": 19,
+      "defaults_keys": [
+        "status",
+        "eintrittsdatum"
+      ],
+      "computed_keys": [],
+      "reason": "Der Jahresbeitrag hängt von der Mitgliedsart ab (Fallunterscheidung) und lässt sich daher ohne Bedingungen nicht berechnen."
+    },
+    "Familienmitglieder": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es sich um Stammdaten ohne numerische Felder oder Datumspaare handelt."
+    }
+  }
+}
